@@ -1,14 +1,14 @@
 {
   "tokenPrice": 0.0,
-  "portfolioValue": 194.5313142521955,
-  "profit": -7.404972747804493,
+  "portfolioValue": 194.2240466758864,
+  "profit": -7.712240324113594,
   "valuation": 0,
   "nasdaqPE": 24.618742,
   "adjustedPE": 14.618742000000001,
-  "muonPrice": 731.515,
-  "tsmonPrice": 355.795,
-  "googlonPrice": 282.285,
-  "currentMuonValue": 111.5414072,
-  "currentTSMonValue": 45.28151805940896,
-  "currentGOOGLonValue": 37.70838899278654
+  "muonPrice": 728.505,
+  "tsmonPrice": 356.84,
+  "googlonPrice": 282.425,
+  "currentMuonValue": 111.0824424,
+  "currentTSMonValue": 45.41451370682413,
+  "currentGOOGLonValue": 37.727090569062256
 }
